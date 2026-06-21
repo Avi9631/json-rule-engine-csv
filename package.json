@@ -1,0 +1,58 @@
+{
+  "name": "json-rule-engine-csv",
+  "version": "1.0.0",
+  "description": "Compile CSV-managed business rules into a fast JSON validation and repair engine",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "API.md",
+    "ARCHITECTURE.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "benchmark": "node benchmark/benchmark.js",
+    "build": "node scripts/build-check.js",
+    "prepare": "husky"
+  },
+  "keywords": [
+    "json",
+    "validation",
+    "csv",
+    "rules-engine",
+    "schema",
+    "repair"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@vitest/coverage-v8": "^3.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^16.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.0.0",
+    "prettier": "^3.0.0",
+    "vitest": "^3.0.0"
+  },
+  "lint-staged": {
+    "*.{js,json,md,yml,yaml}": "prettier --write",
+    "*.js": "eslint --fix"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
